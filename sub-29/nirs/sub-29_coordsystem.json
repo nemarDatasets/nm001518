@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "Optode positions as stored in the source SNIRF probe (3-D, mm, with landmarks), not transformed; the frame is not stated in the files. Per-subject digitised points (digpts.txt) exist in the release but are not used."
+}

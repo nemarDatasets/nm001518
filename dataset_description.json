@@ -1,0 +1,38 @@
+{
+  "Name": "Neural substrates for the encoding of the contextual tonal alternation: An fNIRS study of Mandarin third-tone sandhi in word production",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Chen, Xiaocong"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17605/osf.io/e2pka",
+    "https://osf.io/e2pka",
+    "https://doi.org/10.1016/j.bandl.2025.105636"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "f39c2bb7ec",
+      "CodeURL": "https://github.com/nemarDatasets/nm000672/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/e2pka",
+      "DOI": "10.17605/osf.io/e2pka",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.bandl.2025.105636).",
+  "EthicsApprovals": [
+    "approved by the Human Subjects Ethics Sub-committee of The Hong Kong Polytechnic University (PolyU HK) (Application number: HSEARS20230403004) The Hong Kong Polytechnic University (PolyU HK) (Application number: HSEARS20230403004)"
+  ],
+  "Funding": [
+    "The Hong Kong Polytechnic University, P0043384",
+    "The Hong Kong Polytechnic University, P0046373"
+  ],
+  "Version": "1.0.0"
+}

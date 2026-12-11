@@ -1,0 +1,44 @@
+{
+  "NIRSCoordinateSystem": "fsaverage",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's talairach.xfm is the identity, so these are also MNI305 coordinates; MNI152 coordinates reported by a source were used as reported (MNI152 and MNI305 differ by a few millimetres).",
+  "NIRSCoordinateProcessingDescription": "T2: SNIRF landmarks nasion/LPA/RPA define the head frame; head -> fsaverage MRI by mne.coreg.Coregistration(fiducials=\"auto\").fit_fiducials (rigid, nasion weight 10, LPA/RPA 1, no scaling)",
+  "ProvenanceTier": "T2",
+  "Heuristic": false,
+  "MontageID": "ma9f14bcfc43c2f39",
+  "MontageChannels": "montages/ma9f14bcfc43c2f39_channels.tsv",
+  "RecordingsDescribed": 1,
+  "MontagesAmongRecordings": 1,
+  "SourceOptodesFile": "sub-32/nirs/sub-32_optodes.tsv",
+  "SourceCoordsystemFile": "sub-32/nirs/sub-32_coordsystem.json",
+  "SourceNIRSCoordinateSystem": "Other",
+  "SourceRecording": "sub-46/nirs/sub-46_task-wordproduction_nirs.snirf",
+  "TransformNativeMmToFsaverageMm": [
+    [
+      0.999998,
+      -0.000704,
+      0.00184,
+      1.332381
+    ],
+    [
+      0.000642,
+      0.999441,
+      0.033426,
+      -0.878698
+    ],
+    [
+      -0.001863,
+      -0.033424,
+      0.99944,
+      15.513552
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "FitRMSmm": null,
+  "GeneratedBy": "geomd0_v14"
+}

@@ -1,0 +1,14 @@
+{
+  "TaskName": "wordproduction",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 104,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 23,
+  "RecordingDuration": 3920.66,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "TaskDescription": "Word production of Mandarin third-tone sandhi (per the dataset and paper title)",
+  "ManufacturersModelName": "NIRSport 2",
+  "NIRSPlacementScheme": "montage according to the 10-10 system, with reference to Cz, over bilateral frontal, bilateral temporal, bilateral inferior parietal (see README)",
+  "CapManufacturer": "EasyCap"
+}
