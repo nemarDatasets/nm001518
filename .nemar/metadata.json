@@ -1,0 +1,87 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Chen, Xiaocong": {
+      "orcid": "0000-0003-4692-4359"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/e2pka",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.bandl.2025.105636",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001518",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001518",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "The Hong Kong Polytechnic University",
+      "award_number": "P0043384"
+    },
+    {
+      "funder_name": "The Hong Kong Polytechnic University",
+      "award_number": "P0046373"
+    }
+  ],
+  "title": "Neural substrates for the encoding of the contextual tonal alternation: An fNIRS study of Mandarin third-tone sandhi in word production",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "585 MB (49 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 48 participants performing a phonologically primed picture-naming task. The task targeted Mandarin third-tone sandhi in word production and was designed to probe the neural substrates of contextual tonal alternation. Data were recorded with a NIRx NIRSport 2 system and are provided in BIDS-NIRS format (SNIRF) with events and optode positions.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport 2 at about 10.17 Hz using wavelengths of 760 and 850 nm. The montage had 16 sources, 15 detectors and 8 short detectors, placed according to the 10-10 system with reference to Cz. Participants performed a phonologically primed picture-naming task with Mandarin third-tone sandhi words. Of 52 participants attended, 48 were retained.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Mandarin third-tone sandhi"
+    },
+    {
+      "term": "tone"
+    },
+    {
+      "term": "speech production"
+    },
+    {
+      "term": "word production"
+    },
+    {
+      "term": "picture naming"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "source_hash": "626463efe9334ed4573c77a4a615b2f07490a034746820368b99521ee981e2fd"
+}
