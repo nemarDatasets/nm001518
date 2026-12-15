@@ -1,11 +1,36 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Neural substrates for the encoding of the contextual tonal alternation: An fNIRS study of Mandarin third-tone sandhi in word production",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 48 participants performing a phonologically primed picture-naming task in Mandarin. The study investigates the neural substrates underlying the encoding of contextual tonal alternation, specifically third-tone (T3) sandhi, in word production. Data were recorded with a NIRx NIRSport 2 system and converted to BIDS-NIRS in SNIRF format.",
+  "methods_description": "fNIRS data were acquired with a NIRx NIRSport 2 system (10.17 Hz sampling, 760/850 nm wavelengths, 16 sources, 15 detectors plus 8 short detectors) using an EasyCap and a 10-10 system montage over frontal, temporal and other regions. Participants performed a phonologically primed picture-naming task with T3 sandhi words. 52 participants attended and 48 were retained.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Chen, Xiaocong": {
       "orcid": "0000-0003-4692-4359"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Mandarin"
+    },
+    {
+      "term": "tone sandhi"
+    },
+    {
+      "term": "word production"
+    },
+    {
+      "term": "speech production"
+    },
+    {
+      "term": "picture naming"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/e2pka",
@@ -38,50 +63,21 @@
       "award_number": "P0046373"
     }
   ],
-  "title": "Neural substrates for the encoding of the contextual tonal alternation: An fNIRS study of Mandarin third-tone sandhi in word production",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "585 MB (49 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 48 participants performing a phonologically primed picture-naming task. The task targeted Mandarin third-tone sandhi in word production and was designed to probe the neural substrates of contextual tonal alternation. Data were recorded with a NIRx NIRSport 2 system and are provided in BIDS-NIRS format (SNIRF) with events and optode positions.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport 2 at about 10.17 Hz using wavelengths of 760 and 850 nm. The montage had 16 sources, 15 detectors and 8 short detectors, placed according to the 10-10 system with reference to Cz. Participants performed a phonologically primed picture-naming task with Mandarin third-tone sandhi words. Of 52 participants attended, 48 were retained.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Mandarin third-tone sandhi"
-    },
-    {
-      "term": "tone"
-    },
-    {
-      "term": "speech production"
-    },
-    {
-      "term": "word production"
-    },
-    {
-      "term": "picture naming"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    }
-  ],
-  "source_hash": "626463efe9334ed4573c77a4a615b2f07490a034746820368b99521ee981e2fd"
+  "source_hash": "45fdc29713c7ad6c6e24b7ea986f9142d6f0ed7a55e4ba75a0f3b75072bde62a"
 }
