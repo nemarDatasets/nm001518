@@ -15,7 +15,6 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "f39c2bb7ec",
-      "CodeURL": "https://github.com/nemarDatasets/nm000672/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
@@ -34,5 +33,5 @@
     "The Hong Kong Polytechnic University, P0043384",
     "The Hong Kong Polytechnic University, P0046373"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }

@@ -1,3 +1,7 @@
+1.0.3 2026-12-15
+  - Reconciled full README with the committed BIDS tree (48 participants, single-session layout with 0 ses-* subdirectories, 48 nirs SNIRF recordings totaling 48.2806 h, 104 NIRSCWAMPLITUDE channels / 52 source-detector pairs at 10.1725 Hz, 28,389 events, included derivatives, and absence of code/ and sourcedata/).
+  - Removed dead code/processing, code/qc, code/paper_match, and CodeURL pointers and updated stale cross-accession derivative labels.
+
 1.0.2 2026-12-15
   - Reconcile README counts with committed BIDS tree (48 participants, 48 .snirf recordings, 104 channels).
 
