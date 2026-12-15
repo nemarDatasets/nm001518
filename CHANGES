@@ -1,3 +1,6 @@
+1.0.2 2026-12-15
+  - Reconcile README counts with committed BIDS tree (48 participants, 48 .snirf recordings, 104 channels).
+
 1.0.1 2026-12-15
   - Verified BIDS metadata and updated CHANGES date for publication.
 

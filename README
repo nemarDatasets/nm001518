@@ -30,9 +30,9 @@ Chen, Xiaocong. "Neural substrates for the encoding of the contextual tonal alte
 - Ethics approvals recorded in dataset_description.json: approved by the Human Subjects Ethics Sub-committee of The Hong Kong Polytechnic University (PolyU HK) (Application number: HSEARS20230403004); The Hong Kong Polytechnic University (PolyU HK) (Application number: HSEARS20230403004).
 
 
-## At a glance
+## At a glance (verified file counts)
 
-- 48 participant(s); 48 SNIRF recording(s); task(s): wordproduction; device (sidecar): NIRx Medizintechnik GmbH NIRSport 2; sampling 10.1725 Hz (conversion is preserving BIDS structure; details in Conversion below).
+- 48 participant(s), 0 session(s), 48 recording(s) (.snirf), 104 channels.
 
 ## Contents of this copy
 
