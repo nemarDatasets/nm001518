@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural substrates for the encoding of the contextual tonal alternation: An fNIRS study of Mandarin third-tone sandhi in word production",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 48 participants performing a Mandarin word production task designed to probe the neural substrates of contextual tonal alternation, specifically third-tone sandhi. Data were acquired with a NIRx NIRSport 2 system (760 and 850 nm, 104 channels, 10.17 Hz) and are provided in BIDS-NIRS format with SNIRF files, event markers, optode positions and derivative quality-control reports.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport 2 device using 16 sources and 23 detectors (15 standard and 8 short-separation), forming 52 source-detector pairs at wavelengths of 760 and 850 nm, sampled at 10.1725 Hz. Participants performed a word production task with prime conditions (T3, T2, control), and trigger codes were recorded as events.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 48 participants performing a phonologically primed picture-naming task (word production) with Mandarin third-tone (T3) sandhi words. It was collected to investigate the neural substrates underlying the encoding of contextual tonal alternation. Data were acquired with a NIRx NIRSport 2 system and are provided in BIDS-NIRS format as SNIRF files, with events and optode coordinates.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport 2 system at 10.1725 Hz using 760 and 850 nm wavelengths. The montage had 16 sources and 23 detectors (including 8 short-separation), giving 52 source-detector pairs and 104 channels. Participants performed a phonologically primed picture-naming task involving Mandarin T3 sandhi words, and trigger codes were stored as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,19 +16,22 @@
       "term": "fNIRS"
     },
     {
-      "term": "Mandarin Chinese"
+      "term": "Mandarin tone sandhi"
     },
     {
-      "term": "third-tone sandhi"
+      "term": "word production"
     },
     {
       "term": "speech production"
     },
     {
-      "term": "tone"
+      "term": "tonal alternation"
     },
     {
-      "term": "word production"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -79,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "62cf2d403c629a54124c0f3236f387658607be6b475986607458b54d2ba27140"
+  "source_hash": "127b08d20afc8c535e5cc40b6d6c3310df1cbf4a3889e3e2ab6a96f0e473b784"
 }
