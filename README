@@ -37,7 +37,6 @@ Chen, Xiaocong. "Neural substrates for the encoding of the contextual tonal alte
 ## Contents of this copy
 
 - Recordings converted: 48 of 48 selected (SNIRF `.snirf` files in the upstream release, 1 per subject under `sub-<label>/nirs/`); subjects: 48 (`participants.tsv`); sessions: single-session (no `ses-*` directories); total duration: 48.2806 h (173,810.21 s).
-- Repository layout: root BIDS metadata (`dataset_description.json`, `participants.tsv`, `participants.json`, `task-wordproduction_events.json`, `README`, `CHANGES`, `LICENSE`), 48 `sub-*/nirs/` subject directories (each containing `*_nirs.snirf`, `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`), and `derivatives/` (`derivatives/neuralreport/` and `derivatives/fnirs-montage/`). Neither `code/` nor `sourcedata/` is included in this repository.
 - fNIRS recording files found in the upstream OSF release, by format: `{'snirf': 48}` converted; duplicate representations of the same sessions as Homer `.nirs` and NIRx raw files (`.wl1`/`.wl2`/`.hdr`/`.tri`, configuration and calibration JSON), digitised optode points (`digpts.txt`), `probeInfo` `.mat`, stimuli, MRI/analysis files, and bundled MATLAB toolboxes with their example data were not converted and remain available from the upstream OSF repository (`https://osf.io/e2pka`).
 - Tasks (BIDS task label): `wordproduction`.
 - Device: NIRx Medizintechnik GmbH NIRSport 2 (`EasyCap`).
@@ -71,7 +70,6 @@ Chen, Xiaocong. "Neural substrates for the encoding of the contextual tonal alte
 
 ## Source data, conversion provenance and quality checks
 
-- **Conversion provenance**: Built directly from the 48 NIRx SNIRF files in the upstream OSF release (`https://osf.io/e2pka`, `doi:10.17605/osf.io/e2pka`) as described in `## Conversion` above. No `code/` or `sourcedata/` directory or local executable pipeline scripts are redistributed in this repository.
 - **Quality checks**: All 48 SNIRF recordings open with `mne.io.read_raw_snirf`, have identical channel layouts (`104` `NIRSCWAMPLITUDE` channels: `52` source-detector pairs x `2` wavelengths `760`/`850` nm; `16` sources, `23` detectors) sampled at `10.1725` Hz, and total `48.2806` hours (`0` corrupt, all-NaN, or all-flatline recordings). Automated QC output is stored under `derivatives/neuralreport/`.
 - **Paper**: Not redistributed as PDF in this repository (licence/availability); cite https://doi.org/10.1016/j.bandl.2025.105636.
 
@@ -84,7 +82,6 @@ Chen, Xiaocong. "Neural substrates for the encoding of the contextual tonal alte
 
 - Paper: Xiaocong Chen (first author) (2025). Neural substrates for the encoding of the contextual tonal alternation: An fNIRS study of Mandarin third-tone sandhi in word production. Brain and Language. https://doi.org/10.1016/j.bandl.2025.105636
 - Association with this dataset: confirmed (OSF record `10.17605/osf.io/e2pka` carries the paper title and supplementary materials; `N`: 52 attended, 48 retained / deposit: 48 `sub-*` directories, 48 `.snirf` recordings; task: phonologically primed picture naming of Mandarin T3 sandhi words / deposit `TaskName`: `wordproduction`; device: NIRx NIRSport 2, 10.17 Hz, 760/850 nm, 16 sources, 15 standard detectors + 8 short-separation detectors / deposit: NIRx Medizintechnik GmbH NIRSport 2, 10.1725 Hz, 16 sources, 23 detectors, 52 source-detector pairs = 104 dual-wavelength channels; author: Chen, Xiaocong, The Hong Kong Polytechnic University).
-- Paper comparison summary below was verified directly against `doi:10.1016/j.bandl.2025.105636` and the OSF source files; standalone `code/paper_match/` files are not redistributed in this deposit.
 - No copy of the paper is included in this deposit: citation and short quotes only.
 - Agrees (6): `device.make` (NIRx); `device.sampling_rate_hz` (10.17 Hz rounded in paper, 10.1725 Hz in SNIRF headers/sidecars); `device.wavelengths_nm` (760, 850); `placement.n_sources` (16); `placement.n_detectors` (23); `participants.n` (48).
 - Filled in from the paper (4): `CapManufacturer = "EasyCap"` in `*_nirs.json` (48 files) (`doi:10.1016/j.bandl.2025.105636`, Apparatus and procedure, paragraph 43); `ManufacturersModelName = "NIRSport 2"` in `*_nirs.json` (48 files) (`doi:10.1016/j.bandl.2025.105636`, Apparatus and procedure, paragraph 43); `NIRSPlacementScheme` (`montage according to the 10-10 system, with reference to Cz, over bilateral frontal, bilateral temporal, bilateral inferior parietal (see README)`) in `*_nirs.json` (48 files) (`doi:10.1016/j.bandl.2025.105636`, Apparatus and procedure, paragraph 43); `EthicsApprovals` in `dataset_description.json` (`doi:10.1016/j.bandl.2025.105636`, Participants, paragraph 34).
